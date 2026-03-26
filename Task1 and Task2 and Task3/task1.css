@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px auto;
+    gap :15PX;
+}
+
+input{
+    width: 30%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"]{
+    width: 25%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+#message{
+    width: 50%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    color: white;
+    cursor: pointer;
+}
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+}
+
+label{
+        text-align: left;
+}
